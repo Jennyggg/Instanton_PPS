@@ -1,0 +1,28 @@
+universe = vanilla
+executable = /afs/cern.ch/work/j/jinw/public/Instanton_LRG/production/chain/job.sh
+output = /afs/cern.ch/work/j/jinw/public/Instanton_LRG/production/chain/condor/log/$(tag).out
+error = /afs/cern.ch/work/j/jinw/public/Instanton_LRG/production/chain/condor/log/$(tag).err
+log = /afs/cern.ch/work/j/jinw/public/Instanton_LRG/production/chain/condor/log/feasibility.log
+x509userproxy = /afs/cern.ch/user/j/jinw/x509up_u126712
+request_cpus = 1
+request_memory = 3000
++JobFlavour = "workday"
+arguments = sig $(tag) $(nev) $(seed) $(xlo) $(xhi) $(m1) $(m2)
+queue tag, nev, seed, xlo, xhi, m1, m2 from (
+  sig_x0_m0, 300, 30000, 5.623413e-04, 1.000000e-03, 20, 30
+  sig_x0_m1, 300, 30001, 5.623413e-04, 1.000000e-03, 30, 45
+  sig_x0_m2, 300, 30002, 5.623413e-04, 1.000000e-03, 45, 70
+  sig_x0_m3, 300, 30003, 5.623413e-04, 1.000000e-03, 70, 150
+  sig_x1_m0, 300, 30010, 1.000000e-03, 1.778279e-03, 20, 30
+  sig_x1_m1, 300, 30011, 1.000000e-03, 1.778279e-03, 30, 45
+  sig_x1_m2, 300, 30012, 1.000000e-03, 1.778279e-03, 45, 70
+  sig_x1_m3, 300, 30013, 1.000000e-03, 1.778279e-03, 70, 150
+  sig_x2_m0, 300, 30020, 1.778279e-03, 3.162278e-03, 20, 30
+  sig_x2_m1, 300, 30021, 1.778279e-03, 3.162278e-03, 30, 45
+  sig_x2_m2, 300, 30022, 1.778279e-03, 3.162278e-03, 45, 70
+  sig_x2_m3, 300, 30023, 1.778279e-03, 3.162278e-03, 70, 150
+  sig_x3_m0, 300, 30030, 3.162278e-03, 5.623413e-03, 20, 30
+  sig_x3_m1, 300, 30031, 3.162278e-03, 5.623413e-03, 30, 45
+  sig_x3_m2, 300, 30032, 3.162278e-03, 5.623413e-03, 45, 70
+  sig_x3_m3, 300, 30033, 3.162278e-03, 5.623413e-03, 70, 150
+)

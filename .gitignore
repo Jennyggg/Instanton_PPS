@@ -1,0 +1,20 @@
+# build products
+InstantonGenSD/InstantonGenSD
+InstantonGenSD/test/pythiaCheck
+InstantonGenSD/test/hadronizeHepMC
+InstantonGenSD/validation/mpi/piCal
+InstantonGenSD/validation/reggeon/gtab2
+production/CMSSW_10_6_30_patch1/
+*.o
+*.pyc
+__pycache__/
+# generated events and outputs
+*.lhe
+*.hepmc
+*.root
+*.npz
+*.log
+*.gen.txt
+*.yoda
+gtab2.txt
+proton_spectrum.npy

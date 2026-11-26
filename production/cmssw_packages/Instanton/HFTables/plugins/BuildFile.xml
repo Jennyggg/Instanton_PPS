@@ -1,0 +1,7 @@
+<use name="FWCore/Framework"/>
+<use name="FWCore/ParameterSet"/>
+<use name="DataFormats/NanoAOD"/>
+<use name="DataFormats/CaloTowers"/>
+<use name="DataFormats/HcalRecHit"/>
+<use name="DataFormats/HcalDetId"/>
+<flags EDM_PLUGIN="1"/>
